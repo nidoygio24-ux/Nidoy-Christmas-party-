@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nidoy Christmas Party 2026 - Inuman Edition</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2e1c, #1b4332, #7f1d1d);
+      color: #ffffff;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 215, 0, 0.4);
+      border-radius: 20px;
+      max-width: 480px;
+      width: 100%;
+      padding: 30px 25px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+      position: relative;
+      z-index: 2;
+    }
+
+    .badge {
+      background: #eab308;
+      color: #1a1a1a;
+      font-weight: 800;
+      font-size: 0.75rem;
+      padding: 5px 14px;
+      border-radius: 50px;
+      display: inline-block;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: #fde047;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1rem;
+      color: #e2e8f0;
+      margin-bottom: 22px;
+    }
+
+    .details-box {
+      background: rgba(0, 0, 0, 0.35);
+      border-radius: 14px;
+      padding: 18px;
+      text-align: left;
+      margin-bottom: 20px;
+      border-left: 4px solid #ef4444;
+    }
+
+    .details-box p {
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .details-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .rules-box {
+      background: rgba(239, 68, 68, 0.2);
+      border: 1px dashed #fca5a5;
+      border-radius: 14px;
+      padding: 16px;
+      text-align: left;
+      margin-bottom: 24px;
+    }
+
+    .rules-box h3 {
+      font-size: 1rem;
+      color: #fca5a5;
+      margin-bottom: 8px;
+      text-align: center;
+    }
+
+    .rules-box ul {
+      list-style: none;
+      font-size: 0.9rem;
+    }
+
+    .rules-box li {
+      margin-bottom: 6px;
+    }
+
+    .btn {
+      background: linear-gradient(90deg, #dc2626, #ea580c);
+      color: white;
+      border: none;
+      padding: 14px 24px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 12px;
+      cursor: pointer;
+      width: 100%;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 6px 20px rgba(220, 38, 38, 0.4);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(220, 38, 38, 0.6);
+    }
+
+    #rsvp-msg {
+      margin-top: 15px;
+      font-weight: 600;
+      color: #86efac;
+      display: none;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 0.75rem;
+      color: #cbd5e1;
+    }
+
+    /* Snowflakes */
+    .snowflake {
+      position: fixed;
+      top: -10px;
+      color: white;
+      font-size: 1em;
+      user-select: none;
+      z-index: 1;
+      animation: fall linear infinite;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(105vh);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="badge">🎄 Official Invitation 🍻</div>
+    <h1>NIDOY CHRISTMAS PARTY 2026</h1>
+    <p class="subtitle">Puro Inuman, Kasiyahan, at Videoke Edition</p>
+
+    <div class="details-box">
+      <p>📅 <strong>Petsa:</strong> December 25, 2026</p>
+      <p>⏰ <strong>Oras:</strong> 6:00 PM hanggang maubos ang alak</p>
+      <p>📍 <strong>Lugar:</strong> Sa bahay / Tambayan (Alam niyo na kung saan)</p>
+      <p>🍺 <strong>Ambagan / Dalhin:</strong> Pulutan, Yelo, o Alak (Bawal ang puro kwento lang!)</p>
+    </div>
+
+    <div class="rules-box">
+      <h3>⚠️ HOUSE RULES (BASAHIN!) ⚠️</h3>
+      <ul>
+        <li>🚫 <strong>STRICTLY WALANG MAGMAMAOY!</strong> Ang magdrama o maghanap ng away, automatic uwi.</li>
+        <li>🎤 Walang aagaw ng mic pag may kumakanta.</li>
+        <li>🍻 Walang tatanggi sa tagay—pasa agad ang baso!</li>
+        <li>😂 Good vibes, tawanan, at solid na kwentuhan lang.</li>
+      </ul>
+    </div>
+
+    <button class="btn" onclick="confirmAttendance()">🍻 G AKO! HINDI AKO MAGMAMAOY</button>
+    <p id="rsvp-msg">✅ Ayos! Naka-lista ka na sa tagayan. Kita-kits!</p>
+
+    <div class="footer">
+      Made with ❤️ (Libre lang, hindi 1k hahaha)
+    </div>
+  </div>
+
+  <script>
+    function confirmAttendance() {
+      const msg = document.getElementById('rsvp-msg');
+      msg.style.display = 'block';
+    }
+
+    // Simple snow generator
+    for (let i = 0; i < 25; i++) {
+      let snow = document.createElement('div');
+      snow.className = 'snowflake';
+      snow.innerHTML = '❄';
+      snow.style.left = Math.random() * 100 + 'vw';
+      snow.style.animationDuration = (Math.random() * 3 + 4) + 's';
+      snow.style.opacity = Math.random();
+      snow.style.fontSize = (Math.random() * 12 + 10) + 'px';
+      document.body.appendChild(snow);
+    }
+  </script>
+
+</body>
+</html>
